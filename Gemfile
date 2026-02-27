@@ -26,7 +26,7 @@ gem "faraday"
 
 # Google Calendar integration
 gem "google-apis-calendar_v3", "~> 0.1"
-gem "googleauth", "~> 1.0"
+gem "googleauth", "~> 1.16"
 
 # Google Sign-In (OAuth)
 gem "google_sign_in"
